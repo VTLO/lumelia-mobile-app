@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" alt="lumelia-mobile-app" width="100%"></p>
+
 # Maison Lumélia — Application Mobile iOS & Android (React Native / Expo)
 
 Application mobile officielle pour **Maison Lumélia** (Bijoux Acier 316L, PVD Or 18K & Hypoallergénique).
